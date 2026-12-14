@@ -19,10 +19,9 @@ Every process comes out in the same plain template, with any field it cannot fil
 
 ## How to add it to Claude
 
-1. Download this repository (**Code > Download ZIP**) or clone it.
-2. Compress the `business-process-builder` folder into a zip file. The folder itself must be the root of the zip, with `SKILL.md` inside it.
-3. In the Claude app, open **Customize > Skills** and upload the zip file.
-4. Switch the skill on, then ask Claude something like *"Help me write down our process for onboarding a new customer."*
+1. On this repository's GitHub page, choose **Code > Download ZIP**. Keep the zip as it is; there's no need to unzip it.
+2. In the Claude app, go to **Plugins > Add > Upload plugin** and pick the zip file. (The page also accepts a `.skill` file or a plain `SKILL.md`.)
+3. Switch it on, then ask Claude something like *"Help me write down our process for onboarding a new customer."*
 
 ## Based on
 
