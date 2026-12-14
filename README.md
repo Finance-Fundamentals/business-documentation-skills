@@ -1,31 +1,41 @@
-# Business Process Builder
+# Business Documentation Skills
 
-A Claude skill that helps you define, write down, change, measure, fix and review the processes in your business, so anyone on your team can follow them and understand **why** each step is there.
+Claude skills by Rohith Surya for writing down how a business works, so anyone on the team can follow it and understand **why** each step is there. They work for any business, of any size.
 
-It works for any business, of any size.
+## Skills
 
-## What it does
+| Skill | What it does |
+| --- | --- |
+| [business-process-builder](skills/business-process-builder/SKILL.md) | Define, write down, change, measure, fix or review a business process, SOP, checklist, workflow or handover notes. Every process comes out in the same plain template, with anything it can't fill marked `<to confirm>` instead of guessed. Based on the booklet *Building Processes Your Team Can Follow*. |
 
-Ask Claude for help with a process and the skill picks the right job:
+## How to add them to Claude
 
-1. **Define** a new process, covering seven goals: objective, reason, language, role clarity, prerequisites, care (a named backup) and time.
-2. **Write or fix a step**: one action, one owner, a clear finish and its reason.
-3. **Change** a process: one approved change at a time, recorded and shared with the team.
-4. **Measure** a process: two or three measures, each with a target and an owner.
-5. **Fix** a process that broke: find the step that failed before asking who failed.
-6. **Review** a process: find the missing piece and show how it could fail.
+### Option 1: add the whole collection (recommended)
 
-Every process comes out in the same plain template, with any field it cannot fill marked `<to confirm>` instead of guessed.
+In the Claude app, go to **Plugins > Add marketplace** and paste this repository's link:
 
-## How to add it to Claude
+```
+https://github.com/finance-fundamentals/business-documentation-skills
+```
 
-1. On this repository's GitHub page, choose **Code > Download ZIP**. Keep the zip as it is; there's no need to unzip it.
-2. In the Claude app, go to **Plugins > Add > Upload plugin** and pick the zip file. (The page also accepts a `.skill` file or a plain `SKILL.md`.)
+Then install **business-documentation-skills** from it. Every skill in this repository comes with it, and new skills arrive when you update.
+
+In Claude Code, run:
+
+```
+/plugin marketplace add finance-fundamentals/business-documentation-skills
+/plugin install business-documentation-skills@business-documentation-skills
+```
+
+### Option 2: upload a single skill
+
+1. Make a zip whose top-level folder holds the skill's `SKILL.md`, for example a `business-process-builder` folder with `SKILL.md` directly inside it. You can also use the plain `SKILL.md` file on its own.
+2. In the Claude app, go to **Plugins > Add > Upload plugin** and pick the zip or the `SKILL.md`.
 3. Switch it on, then ask Claude something like *"Help me write down our process for onboarding a new customer."*
 
-## Based on
+## Adding a new skill
 
-The booklet *Building Processes Your Team Can Follow* by Rohith Surya.
+Make a new folder under `skills/`, named after the skill, with a `SKILL.md` inside it. The `name` in its frontmatter must match the folder name. Add a row to the table above. The plugin picks up every folder under `skills/` on its own, so the marketplace files don't need changing; raise the `version` in `.claude-plugin/plugin.json` and `.claude-plugin/marketplace.json` so people get the update.
 
 ## Feedback
 

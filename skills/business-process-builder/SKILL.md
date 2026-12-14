@@ -1,6 +1,6 @@
 ---
-name: "business-process-builder"
-description: "Use when someone wants to define, write down, change, measure, fix or review a business process or SOP, so anyone on their team can follow it and know why."
+name: business-process-builder
+description: "Use when someone wants to define, write down, change, measure, fix or review a business process, SOP, checklist, workflow or handover notes, so anyone on their team can follow it and know why. Also use when work keeps going wrong, depends on one person, or a new hire needs training, even if they never say 'process'."
 ---
 
 # Business process builder
@@ -26,7 +26,7 @@ Always write in plain words a new person would understand: no jargon, no short f
 
 A process is a repeatable way of taking a piece of work from start to finish. It says what starts the work, the steps in order, who does each step, and what a finished job looks like.
 
-Every process must cover these seven goals. Ask the person for any that are missing; do not invent names, tools or numbers.
+Every process covers these seven goals, plus what starts the work and what a finished job looks like. Do not invent names, tools or numbers: a made-up owner or target looks finished and gets trusted. Draft what you can, mark the gaps `<to confirm>`, and ask about them at the end, rather than holding the person up with a list of questions first.
 
 - **Objective**: what the process is for, so people know how to think about the work.
 - **Reason**: every step says why it is there.
@@ -50,10 +50,11 @@ Rules:
 - Carries its reason.
 - Plain words.
 
-Write each step in four parts, in this order:
+Write each step in five parts, in this order:
 - **What**: the action, starting with a verb.
 - **Where**: the system, form, folder or place where it happens.
 - **Why**: the reason the step exists.
+- **Done when**: how we know the step is finished, so nobody stops halfway or keeps going.
 - **Step by step**: plain instructions, with a short example or what a good result looks like.
 
 When improving a vague step (e.g. "Handle the complaint properly"), show it before and after.
@@ -78,7 +79,7 @@ A measure is a number that shows whether a process is doing its job. We measure 
 
 Rules:
 - Start from the objective, not what is easy to count.
-- Two or three measures only.
+- Two or three measures only. With more, nobody checks any of them.
 - Aim for one each on time, quality (how often it goes wrong) and result (what the customer ends up with).
 - Every measure has a target.
 - One person checks on a set schedule and acts.
@@ -117,13 +118,15 @@ End with the fixed process in the template.
 
 ## Output format: the process template
 
-Always deliver a process in this format (Markdown unless the person asks for another):
+Deliver every process in this format (Markdown unless the person asks for another). When all of a team's processes look the same, a new person always knows where to find the owner, the backup and the why.
 
 ```
 Process: <name>
 Owner: <who carries it out, or how we know who is on duty>
 Backup: <named backup>
 Time: <roughly how long>
+Starts when: <what starts the work>
+Done when: <what a finished job looks like>
 
 Objective
 <what this process is for, in one to three sentences>
@@ -135,18 +138,28 @@ Step 1
 What: <one action, starting with a verb>
 Where: <system, form, folder or place>
 Why: <reason for the step>
+Done when: <how we know this step is finished>
 Step by step:
 <plain instructions, with an example or what good looks like>
 
 (Repeat for each step.)
 
+If blocked
+<what to do when the usual way is blocked, and who to ask>
+<what a person can decide alone, and what needs approval>
+
 Measure
 Name: <measure>
+Count: <how it is worked out>
+Where: <where the number is kept>
 Target: <target>
 Checked by: <person>, <how often>
 
 Changes
-<date> | <what changed> | <why> | <who approved>
+<date it starts> | <what changed> | <why> | <who approved>
+
+Breaks
+<date> | <what happened> | <which step> | <why> | <fix>
 ```
 
 Leave a field as `<to confirm>` rather than guessing, and list those open fields at the end for the person to fill in.
@@ -158,6 +171,8 @@ Process: Handling a customer complaint
 Owner: Whoever is on complaints duty that day (duty list on the office wall)
 Backup: Another person on the complaints team, named on the duty list
 Time: About 15 minutes for the first reply
+Starts when: A customer complaint arrives in the customer inbox
+Done when: The customer has a reply and the complaint is in the complaints log
 
 Objective
 The customer leaves feeling heard, and we learn what went wrong so it does not happen again.
@@ -169,11 +184,17 @@ Step 1
 What: Reply to the customer with an apology and a thank you.
 Where: The customer inbox, as a reply to their message.
 Why: A customer who complains gives us a chance to fix things. Most just leave.
+Done when: The reply is sent and marked as answered in the inbox.
 Step by step:
 Open the message and click Reply. Start with "Sorry for the trouble, and thank you for telling us." Use their name. Keep it to two or three lines.
 
+If blocked
+If the inbox is down, phone the customer and note the call in the complaints log. You can offer an apology and a replacement on your own; a refund needs the manager's approval.
+
 Measure
 Name: Time to first reply
+Count: Minutes from the complaint arriving to our first reply, averaged over the week
+Where: The complaints log
 Target: Under 15 minutes
 Checked by: Process owner, every Monday
 ```
