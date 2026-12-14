@@ -19,7 +19,7 @@ Every process comes out in the same plain template, with any field it cannot fil
 
 ## How to add it to Claude
 
-1. Download `business-process-builder.zip` from the [latest release](../../releases), or download this repository and zip the `business-process-builder` folder yourself.
+1. Download [`business-process-builder.zip`](business-process-builder.zip?raw=true) from this repository.
 2. In Claude, open **Settings > Capabilities > Skills** (on some plans, **Customize > Skills**).
 3. Choose **Upload skill** and select the zip file.
 4. Make sure the skill is switched on, then ask Claude something like *"Help me write down our process for onboarding a new customer."*
